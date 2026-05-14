@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 200" width="800" height="200">
+  <defs>
+    <filter id="sg" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Transparent background -->
+  <rect width="800" height="200" fill="none"/>
+
+  <!-- Symbol -->
+  <g transform="translate(90, 100)">
+    <circle cx="0" cy="0" r="72" fill="none" stroke="#1A2332" stroke-width="2.5"/>
+    <circle cx="0" cy="0" r="68" fill="none" stroke="#00E5FF" stroke-width="1" opacity="0.3"/>
+    <g stroke="#00E5FF" stroke-width="1.5" opacity="0.5">
+      <line x1="0" y1="-68" x2="0" y2="-58"/>
+      <line x1="68" y1="0" x2="58" y2="0"/>
+      <line x1="0" y1="68" x2="0" y2="58"/>
+      <line x1="-68" y1="0" x2="-58" y2="0"/>
+    </g>
+    <g stroke="#00E5FF" stroke-width="1" opacity="0.25">
+      <line x1="48.1" y1="-48.1" x2="41.0" y2="-41.0"/>
+      <line x1="48.1" y1="48.1" x2="41.0" y2="41.0"/>
+      <line x1="-48.1" y1="48.1" x2="-41.0" y2="41.0"/>
+      <line x1="-48.1" y1="-48.1" x2="-41.0" y2="-41.0"/>
+    </g>
+    <g stroke="#00E5FF" stroke-width="0.5" opacity="0.15">
+      <line x1="-55" y1="0" x2="55" y2="0"/>
+      <line x1="0" y1="-55" x2="0" y2="55"/>
+    </g>
+    <g filter="url(#sg)">
+      <rect x="-42" y="-8" width="5" height="16" rx="1" fill="#00E5FF" opacity="0.4"/>
+      <rect x="-34" y="-14" width="5" height="28" rx="1" fill="#00E5FF" opacity="0.55"/>
+      <rect x="-26" y="-22" width="5" height="44" rx="1" fill="#00E5FF" opacity="0.7"/>
+      <rect x="-18" y="-30" width="5" height="60" rx="1" fill="#00E5FF" opacity="0.85"/>
+      <rect x="-10" y="-38" width="5" height="76" rx="1" fill="#00E5FF"/>
+      <rect x="5" y="-35" width="5" height="70" rx="1" fill="#00E5FF" opacity="0.9"/>
+      <rect x="13" y="-26" width="5" height="52" rx="1" fill="#00E5FF" opacity="0.75"/>
+      <rect x="21" y="-18" width="5" height="36" rx="1" fill="#00E5FF" opacity="0.6"/>
+      <rect x="29" y="-12" width="5" height="24" rx="1" fill="#00E5FF" opacity="0.45"/>
+      <rect x="37" y="-6" width="5" height="12" rx="1" fill="#00E5FF" opacity="0.3"/>
+    </g>
+    <rect x="-2.5" y="-42" width="5" height="84" rx="2.5" fill="#0D1117" opacity="0.6"/>
+    <line x1="0" y1="-42" x2="0" y2="-38" stroke="#00E5FF" stroke-width="1.5"/>
+    <line x1="0" y1="38" x2="0" y2="42" stroke="#00E5FF" stroke-width="1.5"/>
+    <circle cx="-30" cy="8" r="2" fill="#00E5FF" opacity="0.6"/>
+    <circle cx="25" cy="-6" r="2" fill="#00E5FF" opacity="0.5"/>
+  </g>
+
+  <!-- Wordmark -->
+  <g transform="translate(185, 100)">
+    <text x="0" y="-8" font-family="'SF Pro Display','Inter','Segoe UI',system-ui,sans-serif"
+          font-size="42" font-weight="700" fill="#E8EDF2" letter-spacing="3.5"
+          dominant-baseline="central">ORDERFLOW</text>
+    <text x="2" y="28" font-family="'SF Pro Display','Inter','Segoe UI',system-ui,sans-serif"
+          font-size="20" font-weight="300" fill="#5A7A94" letter-spacing="8"
+          dominant-baseline="central">COCKPIT</text>
+    <line x1="0" y1="10" x2="460" y2="10" stroke="#1A2332" stroke-width="0.5"/>
+  </g>
+</svg>
